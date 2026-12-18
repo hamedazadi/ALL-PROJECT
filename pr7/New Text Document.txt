@@ -1,0 +1,3 @@
+D:\daneshgah\pr7\final.rar
+git remote add origin https://github.com/hamedazadi/PR7
+https://github.com/hamedazadi/PR7/blob/main/final.rar
